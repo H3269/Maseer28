@@ -1,6 +1,11 @@
 {
-  "version": "1.2.20",
-  "publishedAt": "2026-11-26T14:46:16.553Z",
+  "version": "1.2.21",
+  "publishedAt": "2026-11-29T16:49:02.736Z",
   "channel": "production",
-  "sourceCommit": "0f3e2721a20f8ee42ba728be31b8e8ccd977fefb"
+  "sourceCommit": "e91c9a22a45121098360b41d31caf9d47d782d8f",
+  "releaseNotes": [
+    "بهبود عملکرد رابط کاربری",
+    "بهبود دسترسی آفلاین برنامه",
+    "رفع اشکالات و بهبود پایداری اپ"
+  ]
 }
