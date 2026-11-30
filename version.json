@@ -1,8 +1,8 @@
 {
-  "version": "1.2.21",
-  "publishedAt": "2026-11-29T16:49:02.736Z",
+  "version": "1.2.22",
+  "publishedAt": "2026-11-30T15:42:12.291Z",
   "channel": "production",
-  "sourceCommit": "e91c9a22a45121098360b41d31caf9d47d782d8f",
+  "sourceCommit": "de85ad0ac62a7deaf8ee10da631a1a8325af91c6",
   "releaseNotes": [
     "بهبود عملکرد رابط کاربری",
     "بهبود دسترسی آفلاین برنامه",
