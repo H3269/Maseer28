@@ -1,11 +1,9 @@
 {
-  "version": "1.2.22",
-  "publishedAt": "2026-11-30T15:42:12.291Z",
+  "version": "1.2.23",
+  "publishedAt": "2026-11-30T17:10:55.757Z",
   "channel": "production",
-  "sourceCommit": "de85ad0ac62a7deaf8ee10da631a1a8325af91c6",
+  "sourceCommit": "28e770b484261c1509761b03ff41583a782f6c67",
   "releaseNotes": [
-    "بهبود عملکرد رابط کاربری",
-    "بهبود دسترسی آفلاین برنامه",
-    "رفع اشکالات و بهبود پایداری اپ"
+    "بهبود عملکرد رابط کاربری"
   ]
 }
